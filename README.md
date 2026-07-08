@@ -56,6 +56,6 @@ ________________________________________
 •	Create a web version using Flask or Streamlit
 ________________________________________
 Author
-Prajakta Magdum
+ Prajakta Magdum
 •	📧 Email: prajaktamagdum109@gmail.com
 •	💼 LinkedIn: www.linkedin.com/in/prajakta-magdum-0322272a8
