@@ -1,11 +1,14 @@
 🎯 Number Guessing Game
+
 A simple and interactive Python console-based Number Guessing Game where players try to guess a randomly generated number based on the selected difficulty level. The game provides hints, counts the number of attempts, and tracks the best score during the session.
 ________________________________________
 📌 Project Overview
+
 The Number Guessing Game is a Python project that demonstrates fundamental programming concepts such as loops, conditional statements, exception handling, random number generation, and user input validation.
 The player selects a difficulty level, and the program generates a random number within the chosen range. The objective is to guess the correct number in the fewest attempts possible.
 ________________________________________
 ✨ Features
+
 •	🎮 Three Difficulty Levels
 o	Easy (1–20)
 o	Medium (1–50)
