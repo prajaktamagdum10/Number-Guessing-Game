@@ -20,11 +20,17 @@ o	Hard (1–100)
 •	🎲 Random number generation
 
 •	📉 “Too Low” and 📈 “Too High” hints
+                            
 •	🏆 Best score tracking
+
 •	🔄 Play Again option
+
 •	✅ Input validation
+
 •	⚠ Error handling for invalid inputs
+
 •	💻 Simple and user-friendly console interface
+
 ________________________________________
 🛠 Technologies Used
 •	Python 3
