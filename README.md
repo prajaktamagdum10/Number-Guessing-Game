@@ -10,10 +10,15 @@ ________________________________________
 ✨ Features
 
 •	🎮 Three Difficulty Levels
+
 o	Easy (1–20)
+
 o	Medium (1–50)
+
 o	Hard (1–100)
+
 •	🎲 Random number generation
+
 •	📉 “Too Low” and 📈 “Too High” hints
 •	🏆 Best score tracking
 •	🔄 Play Again option
